@@ -1,6 +1,6 @@
 # Architecture — AR4 Palletizing Robot
 
-> **ملخص عربي:** دي خريطة النظام كله — الكاميرا بتشوف الصندوق، نود الرؤية بيحسب مكانه، نود الـ palletizing بيخطط الحركة، MoveIt 2 بيحسب المسار، ros2_control بينفذه، والتنفيذ بيحصل في Gazebo (دلوقتي) أو على الهاردوير الحقيقي (بعدين). المحور السابع الخطي (`joint_7`) جزء من كل ده.
+> **Summary:** This is the map of the whole system — the camera sees the box, the vision node computes its position, the palletizing node plans the motion, MoveIt 2 computes the path, ros2_control executes it, and execution happens in Gazebo (now) or on the real hardware (later). The 7th linear axis (`joint_7`) is part of all of this.
 
 ## 1. System overview
 

@@ -1,6 +1,6 @@
 # Setup Guide — AR4 Palletizing Robot
 
-> **ملخص عربي:** من الصفر لحد ما تشوف الروبوت بيتحرك في RViz و Gazebo — تنصيب Ubuntu 24.04 و ROS 2 Jazzy، وبعدين clone وبناء وتشغيل، بالترتيب، ومع حل أشهر الأخطاء.
+> **Summary:** From zero to seeing the robot move in RViz and Gazebo — installing Ubuntu 24.04 and ROS 2 Jazzy, then cloning, building and running, in order, with fixes for the most common errors.
 
 ## 1. Requirements
 

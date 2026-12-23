@@ -1,6 +1,6 @@
 # MoveIt 2 Guide — planning with the 7th axis
 
-> **ملخص عربي:** MoveIt هو اللي بيخطط الحركة — بتقوله "روح للنقطة دي" وهو يحسب المسار. المجموعة `ar4_arm` فيها المفاصل السبعة كلهم مع بعض (الذراع + التراك)، فالروبوت يقدر يتحرك على التراك وهو بيحرك ذراعه في نفس الوقت.
+> **Summary:** MoveIt is what plans the motion — you tell it "go to this point" and it computes the path. The `ar4_arm` group contains all seven joints together (the arm + the track), so the robot can move along the track while moving its arm at the same time.
 
 ## 1. Status
 

@@ -1,6 +1,6 @@
 # Hardware Checklist — everything still open
 
-> **ملخص عربي:** دي قايمة كل حاجة في الهاردوير لسه متحددتش — كل بند مفتوح، ومكتوب جنبه بيمنع إيه من الشغل. لما يتحدد بند، علّم عليه وحدّث الملف ده والـ URDF.
+> **Summary:** This is the list of everything in the hardware that has not been decided yet — every item is open, with a note on what work it blocks. When an item is decided, check it off and update this file and the URDF.
 
 **Status of every item below: ⏳ OPEN.** Nothing here has been decided yet.
 Each item says what it blocks — do not start the blocked work until the item

@@ -1,6 +1,6 @@
 # URDF Guide — ar4_palletizing.urdf.xacro
 
-> **ملخص عربي:** ملف الـ URDF هو وصف الروبوت — كل لينك ومفصل، من التراك لحد صوابع الجريبر. كل المقاسات اللي فيه دلوقتي تقريبية ومتعلمة "قيسها من السوليد" — الملف ده بيقولك إيه اللي يتقاس وإزاي تملاه بالأرقام الحقيقية.
+> **Summary:** The URDF file is the description of the robot — every link and joint, from the track to the gripper fingers. All the dimensions in it are currently approximate and marked "measure from SolidWorks" — this file tells you what to measure and how to fill in the real numbers.
 
 ## 1. File location
 

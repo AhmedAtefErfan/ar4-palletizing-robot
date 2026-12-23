@@ -1,6 +1,6 @@
 # Vision Guide — classical OpenCV box detection
 
-> **ملخص عربي:** الكاميرا ثابتة فوق نقطة الالتقاط، وبتشوف الصندوق بخوارزمية بسيطة: فصل الصندوق عن السير بلونه، وبعدين نلاقي حدوده ونحسب مركزه وزاويته. مفيش deep learning — الصندوق شكله ثابت والسير لونه مختلف، فالحل الكلاسيكي كفاية وأسرع وأوثق.
+> **Summary:** The camera is fixed above the pick point and sees the box with a simple algorithm: separate the box from the conveyor by its colour, then find its contour and compute its centre and angle. No deep learning — the box shape is fixed and the conveyor colour is different, so the classical solution is enough, faster and more reliable.
 
 ## 1. Status
 

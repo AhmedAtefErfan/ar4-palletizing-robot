@@ -1,6 +1,6 @@
 # FAQ
 
-> **ملخص عربي:** أسئلة سريعة بإجابات سريعة — ابدأ من هنا لو مستعجل.
+> **Summary:** Quick questions with quick answers — start here if you are in a hurry.
 
 ## Do I need hardware to start?
 
